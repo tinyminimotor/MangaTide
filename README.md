@@ -31,7 +31,9 @@
 
 ## 来源与同步
 
-| | Rouman5 · 连载 | ExHentai · 画廊 |
+部分第三方来源包含成人内容，仅限符合年龄和访问条件的用户使用。具体来源见[第三方服务与分发说明](docs/third-party.md)。
+
+| 功能 | 连载来源 | 画廊来源 |
 | --- | --- | --- |
 | 发现 | 热门、近期更新、完结等推荐分栏 | 最新、关注、热门及高级搜索 |
 | 作品管理 | 书架按更新状态筛选，按站点顺序、最近更新或最近阅读排序 | 读取站点收藏分类与数量；加入、移动、移除前需确认 |
@@ -105,7 +107,7 @@ node --test (Get-ChildItem .\scripts\test-*.cjs | ForEach-Object FullName)
 | [Reader.ts](entry/src/main/ets/pages/Reader.ts) · [PageStream.ets](entry/src/main/ets/pages/PageStream.ets) | 阅读布局、分页和连续滚动 |
 | [Shelf.ts](entry/src/main/ets/pages/Shelf.ts) · [History.ts](entry/src/main/ets/pages/History.ts) · [Favorites.ts](entry/src/main/ets/pages/Favorites.ts) | 书架、历史与收藏 |
 | [DiskCache.ets](entry/src/main/ets/pages/DiskCache.ets) · [DownloadCache.ets](entry/src/main/ets/pages/DownloadCache.ets) · [Downloads.ts](entry/src/main/ets/pages/Downloads.ts) | 缓存、离线复用与下载队列 |
-| [design](design) · [docs/images](docs/images) | 应用图标矢量源文件、可用 draw.io 打开编辑的演示 PNG |
+| [design](design) · [docs/images](docs/images) | 应用图标 [方形 PNG](design/MangaTide-icon.png) · [圆角 PNG](design/MangaTide-icon-rounded.png)、矢量源文件、可用 draw.io 打开编辑的演示 PNG |
 
 ## 常见问题
 
@@ -117,11 +119,10 @@ node --test (Get-ChildItem .\scripts\test-*.cjs | ForEach-Object FullName)
 
 **如何反馈问题？** 请在 [Issues](https://github.com/tinyminimotor/MangaTide/issues) 提供系统版本、应用版本或提交号、折叠状态、复现步骤、预期和实际表现。请先遮盖账号信息、私人书架、作品链接与登录信息，不要提交 Cookie、密码、签名材料或完整页面转储。
 
-## 数据、使用边界与致谢
+## 数据与使用边界
 
 - 登录状态由应用内 ArkWeb 管理。偏好、部分历史、缓存与离线文件存放在设备上。清理缓存与删除已下载作品是不同操作。请勿将应用数据目录提交到仓库。
 - 使用第三方服务需遵守其访问条件、年龄限制及内容授权；仅阅读和保存有权访问的内容。站点改版可能导致部分功能暂时不可用。
-- 交互与功能设计参考 [JHenTai](https://github.com/jiangtian616/JHenTai)。
 - 中文标签词典源自 [EhTagTranslation/Database](https://github.com/EhTagTranslation/Database)，提取并整理命名空间、键名和译名。衍生词典按 **CC BY-NC-SA 3.0 中国大陆** 共享，见[来源与版本](entry/src/main/resources/rawfile/eh-tags-notice.txt)及[许可全文](entry/src/main/resources/rawfile/eh-tags-license.md)。该许可仅指词典，不代表整个项目的授权。
 
 ## 许可证

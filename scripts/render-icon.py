@@ -10,6 +10,13 @@ def render(s):return Image.open(BytesIO(resvg_py.svg_to_bytes(svg_string=s))).co
 bg=render(svg.split('<g id="foreground"')[0]+'</svg>')
 fg=render(svg.replace('<rect id="background"','<rect opacity="0" id="background"'))
 icon=Image.alpha_composite(bg,fg)
+# Standalone listing artwork, separate from the launcher layers.
+icon.convert('RGB').save(root/'design/MangaTide-icon.png', optimize=True)
+rounded=icon.copy()
+mask_hd=Image.new('L',(4096,4096))
+ImageDraw.Draw(mask_hd).rounded_rectangle((0,0,4095,4095),960,255)
+rounded.putalpha(mask_hd.resize(icon.size,Image.Resampling.LANCZOS))
+rounded.save(root/'design/MangaTide-icon-rounded.png', optimize=True)
 splash=icon.copy()
 mask=Image.new('L',(1024,1024));ImageDraw.Draw(mask).rounded_rectangle((0,0,1023,1023),240,255)
 splash.putalpha(mask)
