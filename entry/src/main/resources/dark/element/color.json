@@ -1,0 +1,64 @@
+{
+  "color": [
+    {
+      "name": "ms_bg",
+      "value": "#101318"
+    },
+    {
+      "name": "ms_ink",
+      "value": "#EDF2FC"
+    },
+    {
+      "name": "ms_sub",
+      "value": "#A8B5C9"
+    },
+    {
+      "name": "ms_accent",
+      "value": "#3574DD"
+    },
+    {
+      "name": "ms_tint",
+      "value": "#233851"
+    },
+    {
+      "name": "ms_card",
+      "value": "#1B212C"
+    },
+    {
+      "name": "ms_filter",
+      "value": "#181F2A"
+    },
+    {
+      "name": "ms_dock",
+      "value": "#B71A2436"
+    },
+    {
+      "name": "ms_glass",
+      "value": "#9926354A"
+    },
+    {
+      "name": "ms_rim",
+      "value": "#47CEE4FF"
+    },
+    {
+      "name": "ms_sheen",
+      "value": "#2DD4EBFF"
+    },
+    {
+      "name": "ms_lens",
+      "value": "#B3426395"
+    },
+    {
+      "name": "ms_focus",
+      "value": "#E2F3FF"
+    },
+    {
+      "name": "ms_halo",
+      "value": "#405997DB"
+    },
+    {
+      "name": "ms_fade",
+      "value": "#0061AAFF"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+EhTagTranslation/Database contributors · https://github.com/EhTagTranslation/Database
+Revision d6671ca6f8770d0d81e71dc0755afe69721c813f, db.text.json v7.
+eh-tags.tsv: extracted namespace, key and translated name only; reordered, whitespace normalized.
+CC BY-NC-SA 3.0 China Mainland, see eh-tags-license.md. This derived dictionary is shared under the same license.

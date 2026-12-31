@@ -1,0 +1,7 @@
+{
+  "modelVersion": "6.26.22",
+  "name": "mangashelf",
+  "version": "1.0.0",
+  "description": "MangaShelf for HarmonyOS",
+  "dependencies": {}
+}

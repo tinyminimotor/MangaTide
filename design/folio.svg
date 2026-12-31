@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="rouge" x2=".35" y2="1"><stop stop-color="#ee4656"/><stop offset="1" stop-color="#a60832"/></linearGradient>
+    <linearGradient id="silk" x2="0" y2="1"><stop stop-color="#ff8271"/><stop offset="1" stop-color="#f43844"/></linearGradient>
+  </defs>
+  <rect id="background" width="1024" height="1024" fill="url(#rouge)"/>
+  <g id="foreground">
+    <path fill="#ffb5a2" d="M161 423Q161 402 183 404Q400 427 512 728Q624 427 841 404Q863 402 863 423V659Q863 682 841 683Q638 690 529 772Q512 784 495 772Q386 690 183 683Q161 682 161 659Z"/>
+    <path fill="#b91538" d="M190 401Q371 406 512 698Q653 406 834 401V638Q635 652 512 763Q389 652 190 638Z"/>
+    <path fill="#fff6e8" d="M213 337Q213 315 236 318Q404 340 485 454Q499 473 499 499V721Q394 625 235 611Q213 609 213 587Z M811 337Q811 315 788 318Q620 340 539 454Q525 473 525 499V721Q630 625 789 611Q811 609 811 587Z"/>
+    <path fill="#ffc9b6" d="M324 340Q436 383 499 475V704Q436 544 313 510Q299 505 299 488V333Z M700 340Q588 383 525 475V704Q588 544 711 510Q725 505 725 488V333Z"/>
+    <path fill="#fffaf0" d="M324 275Q324 251 345 260Q450 302 512 401Q574 302 679 260Q700 251 700 275V466Q700 484 684 493Q575 548 512 718Q449 548 340 493Q324 484 324 466Z"/>
+    <path fill="#a80930" d="M458 327Q512 383 566 327L552 486Q548 521 512 561Q476 521 472 486Z"/>
+    <path fill="url(#silk)" d="M468 266A44 44 0 0 1 556 266V451Q556 463 546 457L512 435L478 457Q468 463 468 451Z"/>
+  </g>
+</svg>
+
