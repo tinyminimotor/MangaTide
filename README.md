@@ -123,3 +123,11 @@ node --test (Get-ChildItem .\scripts\test-*.cjs | ForEach-Object FullName)
 - 使用第三方服务需遵守其访问条件、年龄限制及内容授权；仅阅读和保存有权访问的内容。站点改版可能导致部分功能暂时不可用。
 - 交互与功能设计参考 [JHenTai](https://github.com/jiangtian616/JHenTai)。
 - 中文标签词典源自 [EhTagTranslation/Database](https://github.com/EhTagTranslation/Database)，提取并整理命名空间、键名和译名。衍生词典按 **CC BY-NC-SA 3.0 中国大陆** 共享，见[来源与版本](entry/src/main/resources/rawfile/eh-tags-notice.txt)及[许可全文](entry/src/main/resources/rawfile/eh-tags-license.md)。该许可仅指词典，不代表整个项目的授权。
+
+## 许可证
+
+Copyright 2026 MangaTide contributors
+
+本项目原创程序代码采用 [Apache License 2.0](LICENSE)，允许按许可条件修改、分发和商用。该授权不涵盖第三方服务、站点内容、品牌及美术资源。**内置中文标签词典另受非商业许可约束**，不能据代码许可推定整个安装包可商用。
+
+使用来源或分发安装包前，请阅读[第三方服务与分发说明](docs/third-party.md)。目前尚未确认两个来源对自动化访问和离线下载的完整授权范围。
